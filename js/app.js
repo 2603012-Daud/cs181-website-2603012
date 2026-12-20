@@ -315,6 +315,14 @@ if (
 
             // Display properties using the current filters
             filterProperties();
+            // Re-align with the URL anchor after property cards load
+if (location.hash) {
+    const target = document.getElementById(location.hash.slice(1));
+
+    if (target) {
+        target.scrollIntoView();
+    }
+}
 
         } catch (error) {
 

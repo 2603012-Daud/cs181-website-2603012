@@ -216,7 +216,7 @@ body.dark {
 
 .navbar > .logo {
     color: var(--primary-color);
-    font-family: Georgia, serif;
+    font-family: "Playfair Display", Georgia, serif;
     font-size: 1.7rem;
     font-weight: bold;
     text-decoration: none;
@@ -270,12 +270,8 @@ body.dark {
 
 h1,
 h2,
-h3 {h1,
-h2,
 h3 {
     font-family: "Playfair Display", Georgia, serif;
-}
-    font-family: Georgia, serif;
 }
 
 .gallery-intro h1 {
@@ -482,7 +478,7 @@ h3 {
 
 .footer-logo {
     color: #ffffff;
-    font-family: Georgia, serif;
+    font-family: "Playfair Display", Georgia, serif;
     font-size: 1.8rem;
     font-weight: bold;
     text-decoration: none;
