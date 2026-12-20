@@ -176,6 +176,25 @@ I used an architectural photograph hosted on Unsplash for the homepage hero sect
 - **Photographer:** Not independently identified.
 
 
+## Screenshots
+
+### Desktop Homepage
+![Desktop Homepage](screenshots/homepage-desktop.png)
+
+### Mobile Homepage
+![Mobile Homepage](screenshots/homepage-mobile.png)
+
+### Property Gallery
+![Property Gallery](screenshots/gallery.png)
+
+### HTML Validation
+![HTML Validation](screenshots/validation-index.png)
+
+Additional validation screenshots:
+- [About validation](screenshots/validation-about.png)
+- [Gallery validation](screenshots/validation-gallery.png)
+- [Contact validation](screenshots/validation-contact.png)
+
 ## Website Testing
 
 I used Playwright with Chromium 161 for automated browser testing on December 20, 2026.
