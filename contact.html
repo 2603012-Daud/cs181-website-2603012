@@ -1,0 +1,268 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="description"
+        content="Contact Estate360 to explore our fictional property showcase and submit a demonstration viewing request.">
+
+    <title>Contact | Estate360</title>
+
+    <!-- Shared website stylesheet -->
+    <link rel="stylesheet" href="css/style.css">
+
+    <!-- Shared JavaScript file -->
+    <script src="js/app.js" defer></script>
+</head>
+
+<body id="top">
+
+    <!-- Website Header and Navigation -->
+    <header class="site-header">
+
+        <nav class="navbar" aria-label="Main navigation">
+
+            <a href="index.html" class="logo">
+                Estate360
+            </a>
+
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="gallery.html">Properties</a></li>
+                <li>
+                    <a href="contact.html" aria-current="page">Contact</a>
+                </li>
+            </ul>
+
+        </nav>
+
+    </header>
+
+
+    <!-- Main Contact Page Content -->
+    <main>
+
+        <!-- Contact Introduction -->
+        <section class="contact-intro">
+
+            <p class="eyebrow">LET'S CONNECT</p>
+
+            <h1>Have a Question?</h1>
+
+            <p>
+                Interested in exploring our property collections?
+                Use the form below to submit a demonstration
+                inquiry or viewing request.
+            </p>
+
+        </section>
+
+
+        <!-- Contact Form Section -->
+        <section class="contact-section">
+
+            <div class="contact-heading">
+
+                <p class="eyebrow">GET IN TOUCH</p>
+
+                <h2 id="contact-form-heading">
+                    Send Us a Message
+                </h2>
+
+                <p>
+                    Fill in the details below. All fields are
+                    required for this demonstration form.
+                </p>
+
+            </div>
+
+
+            <!-- Contact Form -->
+            <form class="contact-form"
+                  id="contact-form"
+                  aria-labelledby="contact-form-heading"
+                  novalidate>
+
+                <!-- Full Name -->
+                <div class="form-field">
+
+                    <label for="full-name">Full Name</label>
+
+                    <input
+                        type="text"
+                        id="full-name"
+                        name="full-name"
+                        placeholder="Enter your full name"
+                        autocomplete="name"
+                        required>
+
+                </div>
+
+
+                <!-- Email Address -->
+                <div class="form-field">
+
+                    <label for="email">Email Address</label>
+
+                    <input
+                        type="email"
+                        id="email"
+                        name="email"
+                        placeholder="Enter your email address"
+                        autocomplete="email"
+                        required>
+
+                </div>
+
+
+                <!-- Inquiry Type -->
+                <div class="form-field">
+
+                    <label for="inquiry-type">Type of Inquiry</label>
+
+                    <select
+                        id="inquiry-type"
+                        name="inquiry-type"
+                        required>
+
+                        <option value="">Choose an inquiry type</option>
+
+                        <option value="property-information">
+                            Property Information
+                        </option>
+
+                        <option value="viewing-request">
+                            Viewing Request
+                        </option>
+
+                        <option value="general-question">
+                            General Question
+                        </option>
+
+                        <option value="other">
+                            Other
+                        </option>
+
+                    </select>
+
+                </div>
+
+
+                <!-- Subject -->
+                <div class="form-field">
+
+                    <label for="subject">Subject</label>
+
+                    <input
+                        type="text"
+                        id="subject"
+                        name="subject"
+                        placeholder="Enter your subject"
+                        required>
+
+                </div>
+
+
+                <!-- Message -->
+                <div class="form-field">
+
+                    <label for="message">Your Message</label>
+
+                    <textarea
+                        id="message"
+                        name="message"
+                        rows="6"
+                        placeholder="Write your message here..."
+                        required></textarea>
+
+                </div>
+
+
+                <!-- JavaScript validation messages appear here -->
+                <p class="form-message"
+                   id="form-message"
+                   role="status"
+                   aria-live="polite"></p>
+
+
+                <!-- Submit Button -->
+                <button
+                    type="submit"
+                    class="button button-primary">
+                    Submit Inquiry
+                </button>
+
+            </form>
+
+        </section>
+
+
+        <!-- Additional Contact Information -->
+        <section class="contact-information">
+
+            <p class="eyebrow">ABOUT THIS FORM</p>
+
+            <h2>A Note Before You Continue</h2>
+
+            <p>
+                This contact form is part of the Estate360
+                university demonstration project. It is designed
+                to demonstrate HTML forms and JavaScript
+                validation.
+            </p>
+
+            <p>
+                No messages are transmitted to a real estate
+                agency, and no actual property viewing can
+                be arranged through this website.
+            </p>
+
+            <a href="gallery.html" class="button">
+                Continue Exploring Properties
+            </a>
+
+        </section>
+
+    </main>
+
+
+    <!-- Shared Website Footer -->
+    <footer class="site-footer">
+
+        <div class="footer-content">
+
+            <a href="index.html" class="footer-logo">
+                Estate360
+            </a>
+
+            <p>Your Dream Home, Our Priority.</p>
+
+            <nav aria-label="Footer navigation">
+
+                <a href="index.html">Home</a>
+                <a href="about.html">About</a>
+                <a href="gallery.html">Properties</a>
+                <a href="contact.html">Contact</a>
+
+            </nav>
+
+            <p>
+                &copy; <span id="current-year">2026</span>
+                Estate360. All rights reserved.
+            </p>
+
+            <p>
+                A fictional property showcase created
+                for CS-181 Application of ICT.
+            </p>
+
+        </div>
+
+    </footer>
+
+</body>
+</html>
