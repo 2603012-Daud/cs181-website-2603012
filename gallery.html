@@ -24,24 +24,39 @@
 
     <header class="site-header">
 
-        <nav class="navbar" aria-label="Main navigation">
 
-            <a href="index.html" class="logo">
-                Estate360
-            </a>
+<nav class="navbar" aria-label="Main navigation">
 
-            <ul class="nav-links">
-                <li><a href="index.html">Home</a></li>
-                <li><a href="about.html">About</a></li>
-                <li>
-                    <a href="gallery.html" aria-current="page">
-                        Properties
-                    </a>
-                </li>
-                <li><a href="contact.html">Contact</a></li>
-            </ul>
+    <a href="index.html" class="logo">
+        Estate360
+    </a>
 
-        </nav>
+    <button
+        type="button"
+        class="menu-toggle"
+        id="menu-toggle"
+        aria-controls="site-navigation"
+        aria-expanded="false">
+        Menu
+    </button>
+
+    <ul class="nav-links" id="site-navigation">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="gallery.html">Properties</a></li>
+        <li><a href="contact.html">Contact</a></li>
+    </ul>
+
+    <button
+        type="button"
+        class="theme-toggle"
+        id="theme-toggle"
+        aria-pressed="false">
+        Dark mode
+    </button>
+
+</nav>
+
 
     </header>
 
@@ -153,6 +168,58 @@
             </div>
 
         </section>
+
+<!-- Dynamic Property Listings -->
+<section class="dynamic-listings" id="all-listings">
+
+    <p class="eyebrow">EXPLORE MORE HOMES</p>
+
+    <h2>Browse Our Listings</h2>
+
+    <p>
+        Explore our fictional property collection.
+        Search by property name, location or type.
+    </p>
+
+    <!-- Search and filter controls -->
+    <div class="listing-filters">
+
+        <div class="form-field">
+
+            <label for="property-search">Search Properties</label>
+
+            <input
+                type="search"
+                id="property-search"
+                placeholder="Search by property or location">
+
+        </div>
+
+        <div class="form-field">
+
+            <label for="property-type-filter">Property Type</label>
+
+            <select id="property-type-filter">
+
+                <option value="">All Property Types</option>
+                <option value="House">House</option>
+                <option value="Apartment">Apartment</option>
+
+            </select>
+
+        </div>
+
+    </div>
+
+    <!-- JavaScript displays loading and result messages here -->
+    <p id="property-status" role="status" aria-live="polite">
+        Loading properties...
+    </p>
+
+    <!-- JavaScript generates all property cards inside this container -->
+    <div class="property-grid" id="property-list"></div>
+
+</section>
 
 
         <!-- ======================================================
@@ -528,7 +595,7 @@
             </nav>
 
             <p>
-                &copy; 2026 Estate360.
+                &copy; <span id="current-year">2026</span> Estate360.
                 All rights reserved.
             </p>
 

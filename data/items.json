@@ -1,0 +1,75 @@
+
+[
+    {
+        "id": 1,
+        "name": "Contemporary Stone House",
+        "location": "F-7, Islamabad",
+        "type": "House",
+        "price": 385000000,
+        "bedrooms": 5,
+        "bathrooms": 5,
+        "size": "1 Kanal",
+        "image": "images/contemporary-stone-house/exterior.jpg",
+        "imageAlt": "Two-storey contemporary house with a grey stone and glass facade and paved front area"
+    },
+    {
+        "id": 2,
+        "name": "Luxury Family Residence",
+        "location": "Bahria Town Phase 8, Rawalpindi",
+        "type": "House",
+        "price": 165000000,
+        "bedrooms": 4,
+        "bathrooms": 4,
+        "size": "6600 sq ft",
+        "image": "images/luxury-family-residence/exterior.jpg",
+        "imageAlt": "Contemporary multi-storey family residence with stone cladding and a glass balcony"
+    },
+    {
+        "id": 3,
+        "name": "Modern City Apartment",
+        "location": "E-11, Islamabad",
+        "type": "Apartment",
+        "price": 48000000,
+        "bedrooms": 2,
+        "bathrooms": 2,
+        "size": "1200 sq ft",
+        "image": "images/modern-city-apartment/lounge.jpg",
+        "imageAlt": "Spacious apartment lounge with wood-effect flooring and an open kitchen"
+    },
+    {
+        "id": 4,
+        "name": "Modern Family Home",
+        "location": "F-10, Islamabad",
+        "type": "House",
+        "price": 125000000,
+        "bedrooms": 4,
+        "bathrooms": 3,
+        "size": "10 Marla",
+        "image": "images/contemporary-stone-house/kitchen.jpg",
+        "imageAlt": "Open kitchen with wooden cabinets, warm lighting and a white island counter"
+    },
+    {
+        "id": 5,
+        "name": "Urban Living Apartment",
+        "location": "G-13, Islamabad",
+        "type": "Apartment",
+        "price": 42000000,
+        "bedrooms": 2,
+        "bathrooms": 2,
+        "size": "1100 sq ft",
+        "image": "images/modern-city-apartment/entrance.jpg",
+        "imageAlt": "Open-plan apartment living area with wood-effect flooring and glass balcony doors"
+    },
+    {
+        "id": 6,
+        "name": "Contemporary Family Home",
+        "location": "Satellite Town, Rawalpindi",
+        "type": "House",
+        "price": 78000000,
+        "bedrooms": 4,
+        "bathrooms": 3,
+        "size": "1 Kanal",
+        "image": "images/luxury-family-residence/lounge.jpg",
+        "imageAlt": "Double-height living room with brown leather sofa and dark feature wall"
+    }
+]
